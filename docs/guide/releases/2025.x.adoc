@@ -1,0 +1,22 @@
+=== 2025.0.0-M1
+
+link:{github}/releases/tag/v2025.0.0-M1[release notes]
+
+🛠 Improvements
+
+* Replace deprecated `buildDir` variable in build.gradle link:{github}/issues/101[#101]
+
+🚀 Dependency Upgrades
+
+* Upgrade to Grace 2025.0.0-M3 link:{github}/issues/97[#97]
+* Upgrade to Grace Profile: Base 2025.0.0-M1 link:{github}/issues/98[#98]
+* Upgrade to Grace Profile: Plugin 2025.0.0-M1 link:{github}/issues/99[#99]
+* Upgrade to Gradle 9.9.2 link:{github}/issues/92[#92]
+
+⚙️ Tasks
+
+* Release v2025.0.0-M1
+* Upgrade to gradle/actions/setup-gradle@v6.4.0
+* Upgrade to actions/setup-java@v6
+* Update GitHub workflows - Switch to '2025.0.x'
+* Next development version: 2025.0.0-SNAPSHOT
